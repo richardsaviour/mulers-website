@@ -2,20 +2,280 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MULERS — Limitless. Motion.</title>
-<meta name="description" content="MULERS footwear. Limitless. Motion.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MULERS — The Mulers Clog. Limitless. Motion.</title>
+<meta name="description" content="The Mulers Clog in Black Jacquard: woven upper, cork footbed, adjustable buckle. One shoe, made to move with you.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="MULERS — Limitless. Motion.">
+<meta property="og:description" content="The Mulers Clog in Black Jacquard. One shoe, made to move with you.">
+<meta property="og:image" content="assets/img/floating.webp">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<style>
-  html,body{margin:0;height:100%}
-  body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;background:#fff;color:#0B0B0C;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
-  img{width:min(560px,82vw);height:auto}
-  p{margin:0;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:#555}
-  p span{color:#D7192A}
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Tomorrow:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/floating-sm.webp" media="(max-width: 799px)">
+<link rel="preload" as="image" href="assets/img/floating.webp" media="(min-width: 800px)">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-  <img src="assets/logo.svg" alt="MULERS">
-  <p>Limitless<span>.</span> Motion<span>.</span> — Coming soon</p>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="top">
+  <div class="nav__inner">
+    <a class="brand" href="#top" aria-label="MULERS home">
+      <svg class="brand__mark" aria-hidden="true"><use href="assets/brand.svg#mark"/></svg>
+      <svg class="brand__word" aria-hidden="true"><use href="assets/brand.svg#wordmark"/></svg>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#details">Details</a>
+      <a href="#angles">360°</a>
+      <a href="#wear">Wear it</a>
+      <a href="#order">How to order</a>
+    </nav>
+    <button class="btn btn--red btn--sm" data-buy type="button">Buy now</button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow">The Mulers Clog · <span class="red">01</span></p>
+      <h1 id="hero-title" class="display">Limitless<span class="red">.</span><br>Motion<span class="red">.</span></h1>
+      <p class="lede">One shoe, one colour, no compromise. A woven black jacquard clog on a cork footbed, built to move with you from morning to midnight.</p>
+      <div class="hero__buy">
+        <button class="btn btn--red" data-buy type="button">Buy now <span aria-hidden="true">→</span></button>
+        <p class="price"><span data-price>Price soon</span><small data-colour>Black Jacquard</small></p>
+      </div>
+    </div>
+
+    <div class="stage" data-stage>
+      <svg class="stage__word" aria-hidden="true" data-parallax><use href="assets/brand.svg#wordmark"/></svg>
+      <div class="stage__shoe" data-tilt>
+        <picture>
+          <source media="(min-width: 800px)" srcset="assets/img/floating.webp">
+          <img src="assets/img/floating-sm.webp" width="596" height="700" alt="A pair of black jacquard Mulers clogs floating, one showing the top, one showing the tread" fetchpriority="high">
+        </picture>
+        <button class="hotspot" style="--x:63%;--y:17%" type="button" aria-describedby="hs1"><span class="hotspot__dot"></span><span class="hotspot__label" id="hs1" role="tooltip">Adjustable buckle</span></button>
+        <button class="hotspot hotspot--left" style="--x:24%;--y:36%" type="button" aria-describedby="hs2"><span class="hotspot__dot"></span><span class="hotspot__label" id="hs2" role="tooltip">Woven jacquard</span></button>
+        <button class="hotspot" style="--x:88%;--y:10%" type="button" aria-describedby="hs3"><span class="hotspot__dot"></span><span class="hotspot__label" id="hs3" role="tooltip">Cork footbed</span></button>
+        <button class="hotspot hotspot--left" style="--x:44%;--y:72%" type="button" aria-describedby="hs4"><span class="hotspot__dot"></span><span class="hotspot__label" id="hs4" role="tooltip">Rubber tread</span></button>
+      </div>
+      <div class="stage__shadow" aria-hidden="true"></div>
+    </div>
+  </div>
+  <a class="hero__scroll" href="#details"><span>Scroll</span><i aria-hidden="true"></i></a>
+</section>
+
+<!-- ============ DETAILS / SPECS ============ -->
+<section class="specs" id="details" aria-labelledby="specs-title">
+  <div class="wrap">
+    <div class="specs__card reveal">
+      <h2 id="specs-title" class="specs__title">The<br>details</h2>
+      <ul class="specs__list">
+        <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18M7 3v18M12 3v18M17 3v18"/></svg><b>Upper</b><span>Woven jacquard</span></li>
+        <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19c0-8 3-14 9-14 3 0 5 2 5 5 0 5-6 9-14 9z"/><circle cx="12" cy="10" r=".6"/><circle cx="9" cy="14" r=".6"/><circle cx="15" cy="13" r=".6"/></svg><b>Footbed</b><span>Natural cork</span></li>
+        <li><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="7" y="6" width="10" height="12" rx="1.5"/><path d="M12 6v12M2 12h5M17 12h5"/></svg><b>Fit</b><span>Adjustable buckle</span></li>
+        <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 15c3-2 6-2 9 0s6 2 9 0M3 19c3-2 6-2 9 0s6 2 9 0M5 10l2-3 2 3 2-3 2 3 2-3 2 3 2-3"/></svg><b>Outsole</b><span>Rubber tread</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STORY BLOCK ============ -->
+<section class="story wrap" aria-labelledby="story-title">
+  <div class="story__text reveal">
+    <p class="eyebrow">Designed around the way you move</p>
+    <h2 id="story-title" class="h2">Slip in.<br>Buckle up.<br><span class="red">Go.</span></h2>
+    <p>No laces, no break-in. The open back lets you step in and out in a second, the buckle sets the fit, and the cork footbed shapes to your step the more you wear it.</p>
+  </div>
+  <figure class="story__img reveal">
+    <img src="assets/img/satin-sm.webp" srcset="assets/img/satin-sm.webp 720w, assets/img/satin.webp 1024w" sizes="(min-width: 900px) 46vw, 92vw" width="720" height="720" loading="lazy" alt="Both clogs from above on champagne satin, showing the cork footbed and buckle">
+  </figure>
+</section>
+
+<!-- ============ ANGLES ============ -->
+<section class="angles" id="angles" aria-labelledby="angles-title">
+  <div class="wrap">
+    <div class="angles__head reveal">
+      <p class="eyebrow">Every angle</p>
+      <h2 id="angles-title" class="h2">Turn it over<span class="red">.</span></h2>
+      <p class="muted">Drag, swipe or tap to see it from every side.</p>
+    </div>
+    <div class="viewer reveal" data-viewer tabindex="0" aria-label="Product viewer. Use the left and right arrow keys to change the angle.">
+      <svg class="viewer__word" aria-hidden="true"><use href="assets/brand.svg#wordmark"/></svg>
+      <img class="is-active" src="assets/img/side.webp" width="1400" height="562" loading="lazy" alt="The clog from the side, cork heel on the left">
+      <img src="assets/img/angle.webp" width="1400" height="656" loading="lazy" alt="The clog from the front three-quarter angle">
+      <img src="assets/img/front.webp" width="797" height="786" loading="lazy" alt="The clog head on, showing the toe and strap">
+      <img src="assets/img/floating.webp" width="1192" height="1400" loading="lazy" alt="The pair floating, showing the upper and the tread">
+    </div>
+    <div class="viewer__tabs" role="group" aria-label="Choose an angle">
+      <button type="button" aria-pressed="true">Side</button>
+      <button type="button" aria-pressed="false">Three-quarter</button>
+      <button type="button" aria-pressed="false">Front</button>
+      <button type="button" aria-pressed="false">Tread</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WEAR IT ============ -->
+<section class="wear" id="wear" aria-labelledby="wear-title">
+  <div class="wrap">
+    <div class="wear__head reveal">
+      <p class="eyebrow">Wear it anywhere</p>
+      <h2 id="wear-title" class="h2">Made for wherever<br>the day takes you<span class="red">.</span></h2>
+    </div>
+  </div>
+  <div class="rail" data-rail>
+    <article class="card reveal">
+      <img src="assets/img/carry-sm.webp" width="720" height="720" loading="lazy" alt="A man walking past concrete with the clogs hooked on two fingers">
+      <div class="card__body"><span class="card__num">01</span><h3>The city</h3><p>Hook them on two fingers and go. Light enough to carry, tough enough for the pavement.</p></div>
+    </article>
+    <article class="card reveal">
+      <img src="assets/img/street-sm.webp" width="720" height="720" loading="lazy" alt="Low angle of a clog under washed black jeans, with a model in a grey hoodie behind">
+      <div class="card__body"><span class="card__num">02</span><h3>Streetwear</h3><p>Black on black with washed denim and a heavy hoodie. Socks optional.</p></div>
+    </article>
+    <article class="card reveal">
+      <img src="assets/img/bike-sm.webp" width="720" height="720" loading="lazy" alt="The pair in the wire basket of a chrome bicycle on newspaper">
+      <div class="card__body"><span class="card__num">03</span><h3>The weekend ride</h3><p>Errands, coffee, the long way home. Step in, buckle, ride.</p></div>
+    </article>
+    <article class="card reveal">
+      <img src="assets/img/moss-sm.webp" width="720" height="720" loading="lazy" alt="A single clog on a mossy stone among ferns">
+      <div class="card__body"><span class="card__num">04</span><h3>Out of town</h3><p>Garden, park, trail head. The rubber tread keeps its grip off the pavement.</p></div>
+    </article>
+    <article class="card reveal">
+      <img src="assets/img/driftwood-sm.webp" width="720" height="720" loading="lazy" alt="A clog balanced on a driftwood branch above volcanic rocks">
+      <div class="card__body"><span class="card__num">05</span><h3>Slow days</h3><p>Pure comfort when the plan is no plan at all.</p></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ GIANT ============ -->
+<section class="giant" aria-labelledby="giant-title">
+  <img src="assets/img/giant-sm.webp" srcset="assets/img/giant-sm.webp 720w, assets/img/giant.webp 1024w" sizes="100vw" width="1024" height="1024" loading="lazy" alt="A giant pair of legs in the clogs sitting on a tower above a busy city street">
+  <div class="giant__text reveal">
+    <h2 id="giant-title" class="display display--md">Bigger than<br>the city<span class="red">.</span></h2>
+  </div>
+</section>
+
+<!-- ============ DARK / BUILT IN BLACK ============ -->
+<section class="dark" aria-labelledby="dark-title">
+  <div class="wrap dark__inner">
+    <figure class="dark__img reveal">
+      <img src="assets/img/reflect-sm.webp" srcset="assets/img/reflect-sm.webp 720w, assets/img/reflect.webp 1024w" sizes="(min-width: 900px) 50vw, 92vw" width="720" height="720" loading="lazy" alt="The pair stacked on a black reflective surface">
+    </figure>
+    <div class="dark__text reveal">
+      <p class="eyebrow eyebrow--light">One colour only</p>
+      <h2 id="dark-title" class="h2">Built in black<span class="red">.</span></h2>
+      <p>We made one colourway and made it properly. A tonal jacquard pattern woven into the upper, matte black hardware, a black sole, and warm natural cork at the heel.</p>
+      <ul class="ticks">
+        <li>Tonal woven jacquard upper</li>
+        <li>Matte black buckle and strap</li>
+        <li>Shaped natural cork footbed</li>
+        <li>Flexible rubber outsole with deep tread</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery wrap" aria-label="Gallery">
+  <figure class="reveal"><img src="assets/img/crates-sm.webp" width="720" height="720" loading="lazy" alt="Three clogs displayed on stacked wooden crates against linen"></figure>
+  <figure class="reveal gallery__cut"><img src="assets/img/side-sm.webp" width="700" height="281" loading="lazy" alt="The Mulers Clog from the side"></figure>
+</section>
+
+<!-- ============ HANDS CTA ============ -->
+<section class="reach" aria-labelledby="reach-title">
+  <img src="assets/img/hands-sm.webp" srcset="assets/img/hands-sm.webp 720w, assets/img/hands.webp 1024w" sizes="100vw" width="1024" height="1024" loading="lazy" alt="Many hands reaching up towards a single floating clog under a spotlight">
+  <div class="reach__text reveal">
+    <h2 id="reach-title" class="display display--md">Everyone's<br>reaching<span class="red">.</span></h2>
+    <p>One shoe. One colour. Made to be worn everywhere.</p>
+    <button class="btn btn--red" data-buy type="button">Get yours <span aria-hidden="true">→</span></button>
+  </div>
+</section>
+
+<!-- ============ HOW TO ORDER ============ -->
+<section class="order wrap" id="order" aria-labelledby="order-title">
+  <div class="order__head reveal">
+    <p class="eyebrow">How to order</p>
+    <h2 id="order-title" class="h2">Three steps<span class="red">.</span> No account needed<span class="red">.</span></h2>
+  </div>
+  <ol class="steps">
+    <li class="reveal"><span>01</span><h3>Pick your size</h3><p>Tap Buy now, choose your size and enter where we should deliver.</p></li>
+    <li class="reveal"><span>02</span><h3>Pay with Paystack</h3><p>Card, bank transfer or USSD, through Paystack's secure checkout.</p></li>
+    <li class="reveal"><span>03</span><h3>We bring it to you</h3><p>You get an order code to track your delivery. A dispatch rider brings your pair to your door.</p></li>
+  </ol>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <a class="brand brand--light" href="#top" aria-label="MULERS, back to top">
+      <svg class="brand__mark" aria-hidden="true"><use href="assets/brand.svg#mark"/></svg>
+      <svg class="brand__word" aria-hidden="true"><use href="assets/brand.svg#wordmark"/></svg>
+    </a>
+    <p class="footer__tag">Limitless<span class="red">.</span> Motion<span class="red">.</span></p>
+    <nav class="footer__links" aria-label="Footer">
+      <a href="#details">Details</a>
+      <a href="#order">How to order</a>
+      <button type="button" data-buy>Buy now</button>
+    </nav>
+    <p class="footer__legal">© <span data-year>2026</span> MULERS. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ============ STICKY BUY BAR (mobile) ============ -->
+<div class="buybar" data-buybar aria-hidden="true">
+  <div class="buybar__info"><b>The Mulers Clog</b><span data-price>Price soon</span></div>
+  <button class="btn btn--red btn--sm" data-buy type="button" tabindex="-1">Buy now</button>
+</div>
+
+<!-- ============ CHECKOUT ============ -->
+<dialog class="checkout" data-checkout aria-labelledby="co-title">
+  <form method="dialog" class="checkout__close-form"><button class="icon-btn" aria-label="Close checkout" value="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form>
+  <div class="checkout__body" data-step="form">
+    <div class="checkout__product">
+      <img src="assets/img/angle-sm.webp" width="700" height="328" alt="">
+      <div><h2 id="co-title" class="checkout__title">The Mulers Clog</h2><p class="muted"><span data-colour>Black Jacquard</span> · <span data-price>Price soon</span></p></div>
+    </div>
+    <form class="checkout__form" data-form novalidate>
+      <fieldset class="sizes">
+        <legend>Size</legend>
+        <div class="sizes__grid" data-sizes></div>
+        <p class="field-error" data-err="size" hidden>Choose your size.</p>
+      </fieldset>
+      <div class="field"><label for="co-name">Full name</label><input id="co-name" name="name" autocomplete="name" required></div>
+      <div class="field-row">
+        <div class="field"><label for="co-phone">Phone</label><input id="co-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+        <div class="field"><label for="co-email">Email</label><input id="co-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="field"><label for="co-address">Delivery address</label><input id="co-address" name="address" autocomplete="street-address" required></div>
+      <div class="field-row">
+        <div class="field"><label for="co-city">City</label><input id="co-city" name="city" autocomplete="address-level2" required></div>
+        <div class="field"><label for="co-state">State</label><input id="co-state" name="state" autocomplete="address-level1" required></div>
+      </div>
+      <p class="field-error" data-err="form" hidden>Please fill in every field.</p>
+      <button class="btn btn--red btn--block" type="submit">Pay with Paystack <span aria-hidden="true">→</span></button>
+      <p class="checkout__note"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Payments are processed securely by Paystack.</p>
+    </form>
+  </div>
+  <div class="checkout__body checkout__done" data-step="done" hidden>
+    <svg class="done__mark" aria-hidden="true"><use href="assets/brand.svg#mark"/></svg>
+    <h2 class="checkout__title" data-done-title>Order received</h2>
+    <p data-done-text></p>
+    <p class="order-code" data-done-code></p>
+    <button class="btn btn--dark btn--block" type="button" data-close>Done</button>
+  </div>
+</dialog>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>
