@@ -4,7 +4,7 @@
 */
 window.MULERS_CONFIG = {
   productName: "The Mulers Clog",
-  colourName: "Black Jacquard",
+  colourName: "Black Canvas",
 
   // Price in naira, as a number (e.g. 45000). Leave null until the price is set.
   price: null,
