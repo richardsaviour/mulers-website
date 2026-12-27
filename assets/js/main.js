@@ -15,6 +15,48 @@
   if (cfg.colourName) $$("[data-colour]").forEach(el => (el.textContent = cfg.colourName));
   $$("[data-year]").forEach(el => (el.textContent = new Date().getFullYear()));
 
+  /* ---------- light / dark theme ---------- */
+  const root = document.documentElement;
+  const themeBtn = $("[data-theme-toggle]");
+  const themeMeta = $('meta[name="theme-color"]');
+  const applyTheme = (t, save) => {
+    root.dataset.theme = t;
+    if (themeMeta) themeMeta.content = t === "dark" ? "#0B0B0C" : "#ffffff";
+    if (themeBtn) themeBtn.setAttribute("aria-label", t === "dark" ? "Switch to light mode" : "Switch to dark mode");
+    if (save) { try { localStorage.setItem("mulers-theme", t); } catch (e) {} }
+  };
+  applyTheme(root.dataset.theme === "dark" ? "dark" : "light", false);
+  themeBtn?.addEventListener("click", () => applyTheme(root.dataset.theme === "dark" ? "light" : "dark", true));
+  // follow the phone/computer setting until the visitor picks one
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", e => {
+    let saved = null; try { saved = localStorage.getItem("mulers-theme"); } catch (_) {}
+    if (!saved) applyTheme(e.matches ? "dark" : "light", false);
+  });
+
+  /* ---------- intro film ---------- */
+  const intro = $(".intro");
+  const film = $("[data-intro]");
+  const filmBtn = $("[data-intro-toggle]");
+  if (intro && film) {
+    if (window.matchMedia("(max-width: 699px)").matches) film.poster = "assets/video/hero-square-poster.webp";
+    let userPaused = false;
+    const setPaused = paused => {
+      intro.classList.toggle("is-paused", paused);
+      filmBtn?.setAttribute("aria-label", paused ? "Play video" : "Pause video");
+    };
+    const play = () => { const p = film.play(); if (p && p.catch) p.catch(() => setPaused(true)); };
+    if (reduce) { film.removeAttribute("autoplay"); film.pause(); userPaused = true; setPaused(true); }
+    filmBtn?.addEventListener("click", () => {
+      if (film.paused) { userPaused = false; play(); setPaused(false); }
+      else { userPaused = true; film.pause(); setPaused(true); }
+    });
+    // save battery: pause while scrolled out of view
+    if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => {
+      if (userPaused) return;
+      if (e.isIntersecting) play(); else film.pause();
+    }, { threshold: 0.15 }).observe(intro);
+  }
+
   /* ---------- nav border on scroll ---------- */
   const nav = $(".nav");
   const onScroll = () => nav && nav.classList.toggle("is-scrolled", window.scrollY > 8);
